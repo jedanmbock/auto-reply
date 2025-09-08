@@ -1,0 +1,44 @@
+{
+  "intents": [
+    {
+      "id": "1f7a8c3d-7e9a-4b0f-8c3a-5b4f6e7d8a9b",
+      "name": "Problème de Configuration de Telephone pour accès a Internet",
+      "response": "Voici la procédure pour configurer votre téléphone pour l'accès à Internet..."
+    },
+    {
+      "id": "2c5b8e4f-8d9c-4a1e-9f7b-6c8d0a2b3c4d",
+      "name": "Demande de Codes Courts (Ne Connait Pas Son Numéro, Consultation Crédit Voix Et Data etc... )",
+      "response": "Pour connaître votre numéro, tapez *825*3*3#. Pour consulter votre solde, tapez *825*3*2*1*1#."
+    },
+    {
+      "id": "3a4c7d6e-9f8b-4c2d-8a6f-5b7e9c0d1a2b",
+      "name": "Demandes liées au compte My Xtremnet (Création, Réinitialisation…)",
+      "response": "Pour créer ou réinitialiser votre compte My Xtremnet, veuillez suivre les instructions sur notre site web."
+    },
+    {
+      "id": "4b6d8e9f-0a1b-4e3c-9d8a-7c6b5f4e3d2a",
+      "name": "SIM Inactive/Invalide/Résiliée",
+      "response": "Si votre carte SIM est inactive, invalide ou résiliée, veuillez vous rapprocher d'une agence CAMTEL pour une assistance."
+    },
+    {
+      "id": "5c8e9f0a-1b2c-4d5e-8f9a-6b5c4d3e2a1b",
+      "name": "Demande liées à la non détection automatique du réseau en zone de roaming",
+      "response": "En zone de roaming, si le réseau n'est pas détecté automatiquement, veuillez redémarrer votre téléphone ou sélectionner manuellement le réseau partenaire."
+    },
+    {
+      "id": "6d9f0a1b-2c3d-4e6f-9a8b-5c4d3e2a1b0c",
+      "name": "Demande d'infos sur les Nouveaux Produits( Recharge En Ligne, Crédit Communication, Coût des Appels, Appareils/Accessoires Défectueux, Etc)",
+      "response": "Vous pouvez trouver toutes les informations sur nos nouveaux produits et services sur notre site web camtel.cm."
+    },
+    {
+      "id": "7e0a1b2c-3d4e-5f6a-8b9c-4d3e2a1b0c9d",
+      "name": "Autres (Listing, Probléme de Site Web/ Data Center, Messagerie, Etc…)",
+      "response": "Un membre de notre équipe support va examiner votre réclamation et vous apportera une réponse personnalisée sous 24 heures."
+    },
+    {
+      "id": "8f1b2c3d-4e5f-6a7b-9c8d-3e2a1b0c9d8e",
+      "name": "Demande de solde",
+      "response": "Le code pour consulter votre solde est *825*3*2*1*1#."
+    }
+  ]
+}
