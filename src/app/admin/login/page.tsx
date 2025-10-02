@@ -28,6 +28,7 @@ export default function LoginPage() {
         setError(data.error || 'Mot de passe invalide');
       }
     } catch (err) {
+      console.log("Erreur lors du login: ",err);
       setError('Une erreur est survenue.');
     }
   };
